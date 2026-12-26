@@ -1585,9 +1585,9 @@ dependencies = [
 
 [[package]]
 name = "hotrod-protocol"
-version = "0.13.3"
+version = "0.13.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c9f3ad883064ee422fe9f0be737f9e00086e26bdc8f57c73e232c9bee89950fd"
+checksum = "a05b8c622d1e0b737f21a123e62fa32475dc042ab1ce9180744fe3661fc4e929"
 dependencies = [
  "base64",
  "hmac",
@@ -1596,6 +1596,7 @@ dependencies = [
  "rustls",
  "rustls-native-certs",
  "sha2",
+ "socket2",
  "thiserror",
  "tokio",
  "tokio-rustls",
@@ -2559,9 +2560,9 @@ dependencies = [
 
 [[package]]
 name = "laravel-rust-infinispan"
-version = "0.5.0"
+version = "0.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "93b5213d250c6189336ca4662952da6d82a9f8a73fe29c4929efcd2275bb70a3"
+checksum = "2b02b1108c763b8bfb32f9b3c2e215b8a5a9d09da4d017466a207e666b66f6ba"
 dependencies = [
  "hotrod-protocol",
  "laravel-rust",
