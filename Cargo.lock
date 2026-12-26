@@ -2560,9 +2560,9 @@ dependencies = [
 
 [[package]]
 name = "laravel-rust-infinispan"
-version = "0.5.1"
+version = "0.5.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2b02b1108c763b8bfb32f9b3c2e215b8a5a9d09da4d017466a207e666b66f6ba"
+checksum = "aeb52ec4b0f913177fea3bfc52167d47656930f791ccf8f6e08c16e92acae981"
 dependencies = [
  "hotrod-protocol",
  "laravel-rust",
